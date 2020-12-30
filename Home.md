@@ -1,6 +1,5 @@
-````Welcome to the zerobattery.github.io wiki!
-# Zero Battery
-We make awesome games, simulators, apps and a lot more...
-[Our website](https://zerobattery.github.io)
+# **ZeroBattery**
+![Zero Battery logo](https://zerobattery.github.io/logo.png)
+We make games, simulators and custom game engines
 
-***
+
